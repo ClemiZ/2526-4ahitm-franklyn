@@ -27,7 +27,7 @@ x-depends_on: &default-depends_on
 services:
 
   glitchtip-postgres:
-    image: postgres:18-alpine
+    image: postgres:19-alpine
     container_name: glitchtip-postgres
     environment:
       POSTGRES_PASSWORD: ${GLITCHTIP_POSTGRES_PASSWORD}
@@ -55,7 +55,7 @@ services:
 
   glitchtip-web:
     container_name: glitchtip-web
-    image: glitchtip/glitchtip:6 # Check https://glitchtip.com/blog/ for new major versions
+    image: glitchtip/glitchtip:7 # Check https://glitchtip.com/blog/ for new major versions
     environment:
       <<: *default-environment
       SERVER_ROLE: all_in_one
