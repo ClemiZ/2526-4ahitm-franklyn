@@ -31,10 +31,10 @@ jobs:
       )
 
     steps:
-      - uses: actions/checkout@v6
+      - uses: actions/checkout@v7
 
       - name: 🍒 Create backport pull requests
-        uses: korthout/backport-action@v4
+        uses: korthout/backport-action@v5
         with:
           github_token: ${{ secrets.BACKPORT_PAT }}
           branch_name: 'backport/${pull_number}/${target_branch}'
